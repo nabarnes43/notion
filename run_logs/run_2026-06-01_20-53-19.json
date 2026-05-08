@@ -1,0 +1,204 @@
+{
+  "run_timestamp": "2026-06-01_20-53-19",
+  "week": "2026-06-01",
+  "pages_created": [
+    {
+      "id": "37377694-506b-81bc-99ee-f810e5420a14",
+      "task": "Workout/Stretch",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:20.935640"
+    },
+    {
+      "id": "37377694-506b-813c-a037-d9a798bedf4a",
+      "task": "Workout/Stretch",
+      "date": "2026-06-02",
+      "created_at": "2026-06-01 20:53:21.623347"
+    },
+    {
+      "id": "37377694-506b-8123-b92e-e1f7cec114e6",
+      "task": "Workout/Stretch",
+      "date": "2026-06-03",
+      "created_at": "2026-06-01 20:53:22.348980"
+    },
+    {
+      "id": "37377694-506b-818f-ad62-e8b3063f368d",
+      "task": "Workout/Stretch",
+      "date": "2026-06-04",
+      "created_at": "2026-06-01 20:53:23.001949"
+    },
+    {
+      "id": "37377694-506b-81b8-b5d6-f20306fd9751",
+      "task": "Journal",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:23.713971"
+    },
+    {
+      "id": "37377694-506b-81d0-be9b-ead675ccd64f",
+      "task": "Journal",
+      "date": "2026-06-02",
+      "created_at": "2026-06-01 20:53:24.345421"
+    },
+    {
+      "id": "37377694-506b-81af-8dfd-d4294be51d2d",
+      "task": "Journal",
+      "date": "2026-06-03",
+      "created_at": "2026-06-01 20:53:25.042839"
+    },
+    {
+      "id": "37377694-506b-811c-a576-e43ee685cebf",
+      "task": "Journal",
+      "date": "2026-06-04",
+      "created_at": "2026-06-01 20:53:25.743862"
+    },
+    {
+      "id": "37377694-506b-81e3-acb2-cab7707a612f",
+      "task": "Journal",
+      "date": "2026-06-05",
+      "created_at": "2026-06-01 20:53:26.468254"
+    },
+    {
+      "id": "37377694-506b-81b8-9d05-d05968472e99",
+      "task": "Journal",
+      "date": "2026-06-06",
+      "created_at": "2026-06-01 20:53:27.270048"
+    },
+    {
+      "id": "37377694-506b-81b6-8dda-e96164a82854",
+      "task": "Journal",
+      "date": "2026-06-07",
+      "created_at": "2026-06-01 20:53:27.928847"
+    },
+    {
+      "id": "37377694-506b-817f-8add-f8ede8c5c0e1",
+      "task": "Make Checking Total 500 + Pay Credit Cards",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:28.739834"
+    },
+    {
+      "id": "37377694-506b-8166-82d9-ec5b3da200bd",
+      "task": "Do Full Finances",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:30.689587"
+    },
+    {
+      "id": "37377694-506b-8118-9d89-d63c7cbb81d2",
+      "task": "Journal Reset",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:31.276407"
+    },
+    {
+      "id": "37377694-506b-815b-84d9-fe8d620f0bbd",
+      "task": "Backup Data",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:31.903534"
+    },
+    {
+      "id": "37377694-506b-81bf-9dcd-e065eda7d993",
+      "task": "Weekly Backlog And Task Cleaning",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:35.121589"
+    },
+    {
+      "id": "37377694-506b-8109-a444-e408698a34b0",
+      "task": "Meal Prep Full Week",
+      "date": "2026-06-06",
+      "created_at": "2026-06-01 20:53:35.770407"
+    },
+    {
+      "id": "37377694-506b-8143-8bfd-c1eac3078502",
+      "task": "Laundry",
+      "date": "2026-06-06",
+      "created_at": "2026-06-01 20:53:37.771507"
+    },
+    {
+      "id": "37377694-506b-8123-9cb1-ea1b0c87683f",
+      "task": "Hair Refresh",
+      "date": "2026-06-06",
+      "created_at": "2026-06-01 20:53:39.159300"
+    },
+    {
+      "id": "37377694-506b-81ab-af3a-ffb69cef18b6",
+      "task": "Grocery Shopping",
+      "date": "2026-06-06",
+      "created_at": "2026-06-01 20:53:39.841567"
+    },
+    {
+      "id": "37377694-506b-8120-b67d-cb4b30fa4248",
+      "task": "Plan Day Objectives",
+      "date": "2026-06-02",
+      "created_at": "2026-06-01 20:53:40.491967"
+    },
+    {
+      "id": "37377694-506b-81fe-aac3-f26b53766a9a",
+      "task": "Plan Day Objectives",
+      "date": "2026-06-03",
+      "created_at": "2026-06-01 20:53:41.191929"
+    },
+    {
+      "id": "37377694-506b-8171-90f8-cada3bbf4f91",
+      "task": "Plan Day Objectives",
+      "date": "2026-06-04",
+      "created_at": "2026-06-01 20:53:41.840249"
+    },
+    {
+      "id": "37377694-506b-8111-bbb0-ea35432fd88b",
+      "task": "Plan Day Objectives",
+      "date": "2026-06-05",
+      "created_at": "2026-06-01 20:53:42.488241"
+    },
+    {
+      "id": "37377694-506b-81a5-826b-e7037b5e006c",
+      "task": "Plan Day Objectives",
+      "date": "2026-06-06",
+      "created_at": "2026-06-01 20:53:43.167302"
+    },
+    {
+      "id": "37377694-506b-8185-95a4-c2ae8ce3d9c4",
+      "task": "Plan Day Objectives",
+      "date": "2026-06-07",
+      "created_at": "2026-06-01 20:53:43.871792"
+    },
+    {
+      "id": "37377694-506b-8131-8fcd-e3d95b2bc2f6",
+      "task": "Mastercard Job",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:44.770900"
+    },
+    {
+      "id": "37377694-506b-8176-847a-c6cbe0ee34ee",
+      "task": "Mastercard Job",
+      "date": "2026-06-02",
+      "created_at": "2026-06-01 20:53:45.427929"
+    },
+    {
+      "id": "37377694-506b-8184-8872-f2aa411ece8e",
+      "task": "Mastercard Job",
+      "date": "2026-06-03",
+      "created_at": "2026-06-01 20:53:46.058650"
+    },
+    {
+      "id": "37377694-506b-81bf-abd5-cf3653ba1e0b",
+      "task": "Mastercard Job",
+      "date": "2026-06-04",
+      "created_at": "2026-06-01 20:53:46.772249"
+    },
+    {
+      "id": "37377694-506b-815e-8dbf-e475adb66f54",
+      "task": "Mastercard Job",
+      "date": "2026-06-05",
+      "created_at": "2026-06-01 20:53:47.385539"
+    },
+    {
+      "id": "37377694-506b-8130-81ea-ee527a1bab1a",
+      "task": "CRM List Calls + Texts",
+      "date": "2026-06-06",
+      "created_at": "2026-06-01 20:53:48.033952"
+    },
+    {
+      "id": "37377694-506b-812c-affa-d2344b554c39",
+      "task": "Weekly Tracker Row",
+      "date": "2026-06-01",
+      "created_at": "2026-06-01 20:53:48.635758"
+    }
+  ]
+}
