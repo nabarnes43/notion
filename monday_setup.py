@@ -125,10 +125,10 @@ DAILY_TASKS = [
             "Projects": ["https://www.notion.so/2a077694506b80a191f2cee8b5f19eb3"],
         }
     },
-    {   # 5. Journal Reset — first Monday of month
+    {   # 5. Journal Reset — last Monday of month (review this month, plan next month)
         "days": [0],
         "template_id": "33b77694-506b-80d7-82bc-ea8d1ad430a5",
-        "condition": "first_monday_of_month",
+        "condition": "last_monday_of_month",
         "properties": {
             "Task name": "Journal Reset",
             "Estimated Minutes": 45,
@@ -286,6 +286,9 @@ DAILY_TASKS = [
 def check_condition(condition_name, task_date):
     if condition_name == "first_monday_of_month":
         return task_date.weekday() == 0 and task_date.day <= 7
+
+    if condition_name == "last_monday_of_month":
+        return task_date.weekday() == 0 and (task_date + timedelta(days=7)).month != task_date.month
 
     if condition_name == "every_3_months_first_monday":
         if not (task_date.weekday() == 0 and task_date.day <= 7):
